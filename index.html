@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sleep Token</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header class="p-5" role="banner">
+        <nav class="container d-flex justify-content-between align-items-center" role="navigation" aria-label="Menu principal">
+
+            <ul class="nav mt-5">
+                <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+                <li class="nav-item"><a class="nav-link" href="#galeria">Galeria</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+            </ul>
+
+            <div id="acessibilidade" class="menu-acessibilidade" aria-label="Ajuste de fonte">
+                <button id="aumentar-fonte" class="btn btn-primary fw-bold" aria-label="Aumentar tamanho da fonte">A +</button>
+                <button id="diminuir-fonte" class="btn btn-primary fw-bold" aria-label="Diminuir tamanho da fonte">A -</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main class="container my-5" role="main">
+        <!-- Seção de início -->
+        <section id="inicio" class="my-5" aria-labelledby="titulo-inicio">
+            <div class="inicio-fundo d-flex justify-content-between align-items-center">
+                <div class="esquerda-conteudo">
+                    <h1 id="titulo-inicio" class="display-4 text-white fst-italic fw-bold">Bem-vindo ao universo ST</h1>
+                    <img src="imgs/img1.png" class="mb-3" alt="Logotipo da banda Sleep Token" width="563" height="278" loading="lazy">
+                    <a href="#sobre" class="btn btn-primary btn-lg botao-inicio fw-semibold">Quero conhecer!</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção sobre -->
+        <section id="sobre" class="my-5 pt-6 secao-tropicalia" aria-labelledby="titulo-sobre">
+            <div class="container d-flex align-items-center flex-wrap">
+                <div class="col-12 col-md-4 d-flex justify-content-center">
+                    <img src="img/vessel.webp" class="rounded-pill" alt="Integrante Vessel da banda Sleep Token" width="273" height="331" loading="lazy">
+                </div>
+                <div class="col-12 col-md-8">
+                    <h2 id="titulo-sobre">O que é Sleep Token?</h2>
+                    <p>
+                        Sleep Token é uma banda britânica anônima: todos tocam mascarados e usam pseudônimos, liderados pela figura “Vessel”.
+                        Eles criaram uma mitologia própria em torno de um “deus” chamado Sleep, e essa aura misteriosa faz parte do apelo do grupo.
+                        Musicalmente, misturam metal/prog/djent com pop, R&B e momentos pianísticos/ambient. Seus álbuns incluem:
+                        <em>Sundowning</em> (2019), <em>This Place Will Become Your Tomb</em> (2021), <em>Take Me Back to Eden</em> (2023) e <em>Even in Arcadia</em> (2025).
+                    </p>
+
+                    <h3>Músicas mais famosas</h3>
+                    <ul>
+                        <li><strong>The Summoning</strong> – viralizou em 2023 e entrou nas paradas do Reino Unido e dos EUA.</li>
+                        <li><strong>Chokehold</strong> – abertura épica e climática do álbum <em>Take Me Back to Eden</em>.</li>
+                        <li><strong>Granite</strong> e <strong>Aqua Regia</strong> – mostram o lado pop/R&B com peso controlado.</li>
+                        <li><strong>Alkaline</strong> – mistura riffs djent com refrão melódico.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Galeria -->
+        <section id="galeria" aria-labelledby="titulo-galeria">
+            <h2 id="titulo-galeria" class="text-center pt-5">Galeria</h2>
+            <div class="container p-3 mt-3 fundo-galeria">
+                <div class="row justify-content-md-center">
+                    <div class="col-md-4">
+                        <img src="imgs/img2.jpg" class="img-fluid rounded-5" alt="Banda Sleep Token em apresentação ao vivo - Foto 1" loading="lazy">
+                    </div>
+                    <div class="col-md-4">
+                        <img src="imgs/img3.jpg" class="img-fluid rounded-5" alt="Banda Sleep Token em apresentação ao vivo - Foto 2" loading="lazy">
+                    </div>
+                </div>
+                <div class="row mt-4 justify-content-md-center">
+                    <div class="col-md-4">
+                        <img src="imgs/img4.jpg" class="img-fluid rounded-5" alt="Banda Sleep Token em apresentação ao vivo - Foto 3" loading="lazy">
+                    </div>
+                    <div class="col-md-4">
+                        <img src="imgs/img5.jpg" class="img-fluid rounded-5" alt="Banda Sleep Token em apresentação ao vivo - Foto 4" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contato -->
+        <section id="contato" aria-labelledby="titulo-contato">
+            <div class="container p-5 d-flex justify-content-center">
+                <div class="col-md-8 col-lg-10 rounded-5 formulario">
+                    <h2 id="titulo-contato" class="mb-3">Entre em contato</h2>
+                    <form aria-label="Formulário de contato">
+                        <div class="form-group mb-3">
+                            <label for="nome">Nome</label>
+                            <input type="text" id="nome" name="nome" class="form-control rounded-3 mt-1" placeholder="Digite seu nome completo" required>
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" class="form-control rounded-3 mt-1" placeholder="Digite seu e-mail" required>
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem" class="form-control rounded-4 mt-2" rows="4" placeholder="Escreva sua mensagem" required></textarea>
+                        </div>
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-primary btn-lg rounded-pill">Enviar mensagem</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="text-center p-3 fst-italic" role="contentinfo">
+        <p>Acesse nossas redes:</p>
+        <nav aria-label="Redes sociais">
+            <a href="#" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+        </nav>
+        <p class="mt-3">Desenvolvido por Eduarda Brazon. Projeto fictício sem fins comerciais.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
